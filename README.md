@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Hi, I'm Muhammed Akanbi Olamide 👋
+Frontend Developer 
+I'm a passionate developer who enjoys building modern, responsive, and user-friendly web applications.
+I'm currently focused on improving my skills in frontend development while exploring the world of cybersecurity.
+🚀 What I Do
+💻 Build responsive websites and web applications
+⚛️ Develop applications with React.js
+🎨 Create modern interfaces with Tailwind CSS
